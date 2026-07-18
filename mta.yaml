@@ -1,0 +1,7 @@
+_schema-version: "3.1"
+ID: kpmtaapp
+version: 0.0.1
+modules:
+  - name: kpsrv
+    type: nodejs
+    path: kpsrv
